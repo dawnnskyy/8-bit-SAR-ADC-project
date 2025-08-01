@@ -1,5 +1,5 @@
 # 8-bit-SAR-ADC-project
-Presentation link of SAR ADC on 50nm technology
+
 
 
 LtSpice simulation design and result 
